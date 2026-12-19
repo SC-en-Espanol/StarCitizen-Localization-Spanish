@@ -1,5 +1,12 @@
 # CHANGELOG
 
+##  v0.14.0  🗓️ *2026-12-19*
+
+- 3.703 claves nuevas incorporadas respecto a la versión 4.10.3.
+- 173 entradas revisadas o modificadas para actualizar traducciones existentes.
+- Nuevos textos para la interfaz, misiones, contratos, naves, equipamiento y otros contenidos del juego.
+- Actualización de textos y terminología para adaptarlos al contenido de la versión 5.0.
+
 ##  v0.13.4  🗓️ *2026-11-12*
 
 - LIVE 4.10.3
